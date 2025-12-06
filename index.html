@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karent Yulieth Rodriguez Chaverra</title>
+
+    <style>
+        body { font-family: Arial; margin: 0; padding: 0; background-color: #b5e2f8; }
+        header, footer { background: rgb(4, 154, 247); color: rgb(27, 24, 27); text-align: center; padding: 15px; }
+        nav { background: #f6c6fc; text-align: center; padding: 10px; }
+        nav a { margin: 10px; text-decoration: none; color: black; }
+        section { padding: 20px; }
+
+        /* TODAS LAS IMÁGENES IGUALES */
+        img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin: 5px;
+        }
+
+        /* VIDEO RESPONSIVO */
+        .video-container {
+            position: relative;
+            width: 100%;
+            max-width: 560px;
+            margin: auto;
+            overflow: hidden;
+            padding-top: 56.25%; /* proporción 16:9 */
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        @media (max-width: 600px){
+            img { width: 100%; height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SPA y BELLEZA DONDE EL ALMA ES CREATIVA</h1>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#galeria">Galería</a>
+</nav>
+
+<section id="inicio">
+    <h2>Inicio</h2>
+    <p>Bienvenidos a nuestro Spa.</p>
+
+    <!-- VIDEO RESPONSIVO -->
+    <div class="video-container">
+    <iframe 
+        src="https://www.youtube.com/embed/ztJEl5z1TyE"
+        title="Video Spa y Belleza"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+</div>
+
+    <br>
+
+    <button onclick="mensaje()">Haz clic aquí</button>
+</section>
+
+<section id="servicios">
+    <h2>Servicios</h2>
+    <ul>
+        <li>Masajes</li>
+        <img src="https://halmma.com/wp-content/uploads/2023/12/CRM_Nochevieja_V3-700x600.png" alt="imag1">
+
+        <li>Faciales</li>
+        <img src="https://nuevapielspa.com/wp-content/uploads/2024/01/tratamientos-faciales-medellin.jpg" alt="imag2">
+
+        <li>Relajación</li>
+        <img src="https://www.revista-ballesol.com/wp-content/uploads/2023/07/mujer-relajada-disfrutando-mar-1.jpg" alt="imag3">
+    </ul>
+    <a href="https://superwow.com.co/ciudad/medellin/" target="_blank">Página externa</a>
+</section>
+
+<section id="galeria">
+    <h2>Galería</h2>
+
+    <img src="https://i.pinimg.com/736x/09/66/74/096674cf25badd6bd9f458ae47cdcd99.jpg" alt="imag1">
+    <img src="https://cosmetologas.com/wp-content/uploads/2025/08/french_nails_disenos_03_0825-700x570.jpg" alt="imag2">
+    <img src="https://media.vogue.mx/photos/67f84895fd542d8770b48159/2:3/w_2560%2Cc_limit/unas-con-manicure-de-charms.jpg" alt="img3">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6lhiDsN8kA0NFGVbVhftCA2mNQU8voSXCVQ&s" alt="imag4">
+    <img src="https://www.cosmeticosalamoda.com/cdn/shop/articles/Pegatina_rectangular_nombres_doodle_infantil_azul_blanco_negro_amarillo_2.png?v=1719526703" alt="imag5">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0BQYX_EMfGTnDjKs9d9nqWhZdZOvqDEnrzA&s" alt="imag6">
+
+</section>
+
+<footer>
+     Spa y Belleza
+</footer>
+
+<script>
+function mensaje(){
+    alert("Gracias por visitar el Spa, espero que vuelvas");
+}
+</script>
+
+</body>
+</html>
